@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin · Tarkeeb Labs</title>
+<link rel="stylesheet" href="/admin/admin.css">
+<script src="/admin/admin.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <strong>Tarkeeb Labs admin</strong>
+  <span class="topbar-actions">
+    <a href="/" target="_blank" rel="noopener">View site</a>
+    <button type="button" id="logout" hidden>Log out</button>
+  </span>
+</header>
+
+<noscript><p class="notice">The admin screen needs JavaScript.</p></noscript>
+
+<main id="login" class="login" hidden>
+  <h1>Log in</h1>
+  <form id="login-form">
+    <label for="password">Password</label>
+    <input id="password" type="password" autocomplete="current-password" required>
+    <p id="login-message" class="error" role="alert"></p>
+    <button type="submit" class="primary">Log in</button>
+  </form>
+</main>
+
+<div id="editor" class="editor" hidden>
+  <nav id="sections" aria-label="Page sections"></nav>
+  <main id="panel"></main>
+</div>
+
+<footer id="savebar" class="savebar" hidden>
+  <p id="status" role="status"></p>
+  <span class="savebar-actions">
+    <button type="button" id="undo" hidden>Undo delete</button>
+    <button type="button" id="discard">Discard changes</button>
+    <button type="button" id="save" class="primary">Save changes</button>
+  </span>
+</footer>
+</body>
+</html>

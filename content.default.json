@@ -1,0 +1,356 @@
+{
+  "site": {
+    "title": "Tarkeeb Labs"
+  },
+  "header": {
+    "brand": "Tarkeeb Labs",
+    "nav": [
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "Use Cases",
+        "href": "/use-cases"
+      },
+      {
+        "label": "Team",
+        "href": "/team"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
+    ]
+  },
+  "hero": {
+    "title": "There's always a way.",
+    "text": "Tarkeeb Labs builds practical solutions to India's problems, using whatever each one needs: software, AI, hardware or simply a better process.",
+    "buttonLabel": "Tell us a problem",
+    "buttonLink": "#contact"
+  },
+  "slideshow": {
+    "visible": true,
+    "description": "The word Tarkeeb written in the 22 scheduled languages of India, one after another",
+    "words": [
+      {
+        "language": "Hindi",
+        "code": "hi",
+        "word": "तरकीब",
+        "font": "devanagari",
+        "direction": "ltr"
+      },
+      {
+        "language": "Tamil",
+        "code": "ta",
+        "word": "தர்கீப்",
+        "font": "tamil",
+        "direction": "ltr"
+      },
+      {
+        "language": "Bengali",
+        "code": "bn",
+        "word": "তরকীব",
+        "font": "bengali",
+        "direction": "ltr"
+      },
+      {
+        "language": "Konkani",
+        "code": "kok",
+        "word": "तरकीब",
+        "font": "devanagari",
+        "direction": "ltr"
+      },
+      {
+        "language": "Telugu",
+        "code": "te",
+        "word": "తర్కీబ్",
+        "font": "telugu",
+        "direction": "ltr"
+      },
+      {
+        "language": "Urdu",
+        "code": "ur",
+        "word": "ترکیب",
+        "font": "nastaliq",
+        "direction": "rtl"
+      },
+      {
+        "language": "Marathi",
+        "code": "mr",
+        "word": "तरकीब",
+        "font": "devanagari",
+        "direction": "ltr"
+      },
+      {
+        "language": "Kannada",
+        "code": "kn",
+        "word": "ತರ್ಕೀಬ್",
+        "font": "kannada",
+        "direction": "ltr"
+      },
+      {
+        "language": "Gujarati",
+        "code": "gu",
+        "word": "તરકીબ",
+        "font": "gujarati",
+        "direction": "ltr"
+      },
+      {
+        "language": "Nepali",
+        "code": "ne",
+        "word": "तरकीब",
+        "font": "devanagari",
+        "direction": "ltr"
+      },
+      {
+        "language": "Malayalam",
+        "code": "ml",
+        "word": "തർകീബ്",
+        "font": "malayalam",
+        "direction": "ltr"
+      },
+      {
+        "language": "Punjabi",
+        "code": "pa",
+        "word": "ਤਰਕੀਬ",
+        "font": "gurmukhi",
+        "direction": "ltr"
+      },
+      {
+        "language": "Sanskrit",
+        "code": "sa",
+        "word": "तरकीब",
+        "font": "devanagari",
+        "direction": "ltr"
+      },
+      {
+        "language": "Odia",
+        "code": "or",
+        "word": "ତରକୀବ",
+        "font": "oriya",
+        "direction": "ltr"
+      },
+      {
+        "language": "Assamese",
+        "code": "as",
+        "word": "তৰকীব",
+        "font": "bengali",
+        "direction": "ltr"
+      },
+      {
+        "language": "Bodo",
+        "code": "brx",
+        "word": "तरकीब",
+        "font": "devanagari",
+        "direction": "ltr"
+      },
+      {
+        "language": "Santali",
+        "code": "sat",
+        "word": "ᱛᱟᱨᱠᱤᱵ",
+        "font": "olchiki",
+        "direction": "ltr"
+      },
+      {
+        "language": "Maithili",
+        "code": "mai",
+        "word": "तरकीब",
+        "font": "devanagari",
+        "direction": "ltr"
+      },
+      {
+        "language": "Sindhi",
+        "code": "sd",
+        "word": "ترڪيب",
+        "font": "naskh",
+        "direction": "rtl"
+      },
+      {
+        "language": "Dogri",
+        "code": "doi",
+        "word": "तरकीब",
+        "font": "devanagari",
+        "direction": "ltr"
+      },
+      {
+        "language": "Manipuri (Meitei)",
+        "code": "mni",
+        "word": "ꯇꯔꯀꯤꯕ",
+        "font": "meetei",
+        "direction": "ltr"
+      },
+      {
+        "language": "Kashmiri",
+        "code": "ks",
+        "word": "ترکیٖب",
+        "font": "nastaliq",
+        "direction": "rtl"
+      }
+    ]
+  },
+  "about": {
+    "visible": true,
+    "heading": "What is a tarkeeb?",
+    "text": "Tarkeeb means a clever way to get something done.\n\nWe start with a real problem faced by people in India, understand it up close, and then choose the tool. Sometimes that's technology. Sometimes it's something much simpler."
+  },
+  "steps": {
+    "visible": true,
+    "items": [
+      {
+        "heading": "1. Find the problem",
+        "text": "Begin with something people actually struggle with."
+      },
+      {
+        "heading": "2. Understand it",
+        "text": "Look at it up close, with the people who live it."
+      },
+      {
+        "heading": "3. Choose the tool",
+        "text": "Use the simplest thing that solves it well."
+      }
+    ]
+  },
+  "team": {
+    "visible": true,
+    "heading": "Team",
+    "members": [
+      {
+        "name": "Nishant Rakesh",
+        "role": "",
+        "bio": ""
+      },
+      {
+        "name": "Hemant Rakesh",
+        "role": "Founder",
+        "bio": "Builds practical AI tools, many of them designed to run on a person's own device: casualty records spoken aloud by field medics, search through hours of video, and removal of personal details inside the browser. Also builds apps for local businesses and everyday life."
+      }
+    ]
+  },
+  "useCases": {
+    "visible": true,
+    "heading": "Use Cases",
+    "intro": "Things we have built, by the sector they serve. Edge Deployment means the main job runs on your own device or server without a cloud service. Low Memory means it does not need to load an AI model larger than 1 GB.",
+    "items": [
+      {
+        "title": "Hands-free casualty records for medics",
+        "description": "A medic speaks and Shruti turns it into a structured casualty record, built to cope with field noise. It records and prompts; it never recommends treatment. Not validated for clinical use.",
+        "destination": "product",
+        "destinationName": "Shruti",
+        "link": "",
+        "linkLabel": "",
+        "sectors": "Defence, Healthcare",
+        "details": "Edge Deployment: Yes\nLow Memory: Yes\nInternet Connection Required: No (one model download on first run; none with the memory-card build)\nGPU Required: No\nData Stays on Device: Yes\nStage: Prototype"
+      },
+      {
+        "title": "Find the moment in hours of video",
+        "description": "Type what you are looking for, such as a person in a red shirt next to a car, and get the moments that show it. Open-source models run on your own machine.",
+        "destination": "product",
+        "destinationName": "VideoSearch",
+        "link": "",
+        "linkLabel": "",
+        "sectors": "Security & Surveillance, Industrial Safety",
+        "details": "Edge Deployment: Yes\nLow Memory: No\nInternet Connection Required: No (after the first model download)\nGPU Required: No\nData Stays on Device: Yes\nStage: Working app"
+      },
+      {
+        "title": "Personal details removed before you press send",
+        "description": "A Chrome extension that spots Aadhaar, PAN, UPI IDs, phone numbers, card numbers and more in what you type, and redacts them inside your browser.",
+        "destination": "product",
+        "destinationName": "BlurWeb",
+        "link": "",
+        "linkLabel": "",
+        "sectors": "Data Privacy & Governance",
+        "details": "Edge Deployment: Yes\nLow Memory: Yes\nInternet Connection Required: No (the extension itself sends nothing)\nGPU Required: No\nData Stays on Device: Yes\nStage: Working extension, not yet confirmed on live sites"
+      },
+      {
+        "title": "Know what data you hold and how risky it is",
+        "description": "A data governance platform with an asset catalogue, risk scores, policies and lineage. This first version runs on sample logic and demo sign-in.",
+        "destination": "product",
+        "destinationName": "Aurelium",
+        "link": "",
+        "linkLabel": "",
+        "sectors": "Data Privacy & Governance",
+        "details": "Edge Deployment: Yes\nLow Memory: Yes\nInternet Connection Required: No\nGPU Required: No\nData Stays on Device: Yes (on your own server)\nStage: MVP demo"
+      },
+      {
+        "title": "Take shop orders on WhatsApp",
+        "description": "A WhatsApp bot for local vendors. It reads Hinglish orders, shows the total, asks for UPI payment and keeps the customer updated until delivery.",
+        "destination": "product",
+        "destinationName": "DukaanWala",
+        "link": "",
+        "linkLabel": "",
+        "sectors": "Retail & Local Business",
+        "details": "Edge Deployment: No\nLow Memory: Yes\nInternet Connection Required: Yes\nGPU Required: No\nData Stays on Device: No (uses WhatsApp and a cloud AI service)\nStage: Prototype"
+      },
+      {
+        "title": "Book local home services",
+        "description": "A mobile-first marketplace where customers book services such as AC repair and vendors accept and track the jobs.",
+        "destination": "product",
+        "destinationName": "DukaanWala App",
+        "link": "",
+        "linkLabel": "",
+        "sectors": "Home Services, Retail & Local Business",
+        "details": "Edge Deployment: No\nLow Memory: Yes\nInternet Connection Required: Yes\nGPU Required: No\nData Stays on Device: No\nStage: Web prototype"
+      },
+      {
+        "title": "Blogging in Indian languages",
+        "description": "Write and read stories in Hindi, Tamil, Bengali, Urdu and other Indian languages, with tagging and translation by open models you host yourself.",
+        "destination": "product",
+        "destinationName": "Apna Journal",
+        "link": "",
+        "linkLabel": "",
+        "sectors": "Media & Publishing",
+        "details": "Edge Deployment: No\nLow Memory: No (the translation and tagging models are several GB)\nInternet Connection Required: Yes\nGPU Required: No\nData Stays on Device: No (stored on the server)\nStage: Web app"
+      },
+      {
+        "title": "Recommendations from people you trust",
+        "description": "A mobile app where family and friends share places, dishes and films worth trying.",
+        "destination": "product",
+        "destinationName": "Circle",
+        "link": "",
+        "linkLabel": "",
+        "sectors": "Consumer & Social",
+        "details": "Edge Deployment: Yes\nLow Memory: Yes\nInternet Connection Required: No (sharing between phones is not built yet)\nGPU Required: No\nData Stays on Device: Yes\nStage: App prototype"
+      },
+      {
+        "title": "Practise emergency decisions on a live monitor",
+        "description": "A training game: a patient is in trouble, you write the orders and the bedside monitor responds. Not clinical guidance.",
+        "destination": "product",
+        "destinationName": "Vital Orders",
+        "link": "",
+        "linkLabel": "",
+        "sectors": "Healthcare, Education & Training",
+        "details": "Edge Deployment: Yes\nLow Memory: Yes\nInternet Connection Required: No\nGPU Required: No\nData Stays on Device: Yes\nStage: Playable game"
+      },
+      {
+        "title": "Practise handling a production outage",
+        "description": "A web game about incident response. You choose an action at each step, watch the monitor react and learn why the best action wins.",
+        "destination": "product",
+        "destinationName": "Steady State",
+        "link": "",
+        "linkLabel": "",
+        "sectors": "IT Operations, Education & Training",
+        "details": "Edge Deployment: No\nLow Memory: Yes\nInternet Connection Required: Yes\nGPU Required: No\nData Stays on Device: No (play is recorded only if you accept)\nStage: Playable game"
+      },
+      {
+        "title": "A daily quiz on data and AI",
+        "description": "Seven questions, thirty seconds each, rewarding the rare right answer, with a percentile at the end.",
+        "destination": "product",
+        "destinationName": "Long Tail Daily",
+        "link": "",
+        "linkLabel": "",
+        "sectors": "Education & Training",
+        "details": "Edge Deployment: No\nLow Memory: Yes\nInternet Connection Required: Yes\nGPU Required: No\nData Stays on Device: No\nStage: Playable game"
+      }
+    ]
+  },
+  "extraSections": [],
+  "contact": {
+    "visible": true,
+    "heading": "Har mushkil ki ek tarkeeb.",
+    "text": "Facing a problem worth solving? Write to us at [YOUR EMAIL]."
+  },
+  "footer": {
+    "text": "Tarkeeb Labs · Made here, for here."
+  }
+}
